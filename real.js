@@ -4,7 +4,7 @@ const RP=[
 [1,0,"What is the basic unit of electrical power?","Watt.","Ohm.","Volt.","Ampere.",3],
 [1,0,"What is the term used to express the amount of electrical energy stored in an electrostatic field?","Joules.","Coulombs.","Watts.","Volts.",3],
 [1,0,"What device is used to store electrical energy in an electrostatic field?","Capacitor.","Battery.","Transformer.","Inductor.",3],
-[1,0,"What formula would determine the inductive reactance of a coil if frequency and coil inductance are known?","XL = 2 f L","XL =  f L","XL = 1 / 2 f C","XL = 1 / R2+X2",3],
+[1,0,"What formula would determine the inductive reactance of a coil if frequency and coil inductance are known?","XL = 2πfL","XL = πfL","XL = 1 / 2πfC","XL = 1 / √(R²+X²)",3],
 [1,0,"What is the term for the out-of-phase power associated with inductors and capacitors?","Reactive power.","Effective power.","True power.","Peak envelope power.",3],
 [2,0,"What determines the strength of the magnetic field around a conductor?","The amount of current.","The resistance divided by the current.","The ratio of the current to the resistance.","The diameter of the conductor.",3],
 [2,0,"What will produce a magnetic field?","A current flowing through a conductor.","A DC source not connected to a circuit.","The presence of a voltage across a capacitor.","The force that drives current through a resistor.",3],
