@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GROL Study Guide</title>
+<meta name="description" content="FCC GROL Element 1 and Element 3 study guide: notes, flashcards, calculators, practice quizzes and mock exams.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--mute:#5b6572;--line:#dfe3e8;--acc:#0b63ce;--acc2:#e8f1fd;--ok:#12803c;--okbg:#e5f6ec;--bad:#b3261e;--badbg:#fdeceb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1318;--card:#171c23;--ink:#e8ecf1;--mute:#98a3b1;--line:#2a313b;--acc:#5aa2ff;--acc2:#16263d;--ok:#4cc27a;--okbg:#10281a;--bad:#ff7a70;--badbg:#341716}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:18px 16px 0;max-width:900px;margin:0 auto}
+h1{font-size:1.4rem;margin:0}
+.sub{color:var(--mute);font-size:.9rem;margin:2px 0 12px}
+nav{position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+nav div{max-width:900px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:.92rem;cursor:pointer}
+nav button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{max-width:900px;margin:0 auto;padding:16px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 14px}
+h2{font-size:1.2rem;margin:0 0 8px}h3{font-size:1.02rem;margin:14px 0 6px}
+ul{padding-left:1.2rem;margin:6px 0}li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:8px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left}th{background:var(--acc2)}
+code,.f{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--acc2);padding:1px 6px;border-radius:5px;font-size:.92em}
+.warn{background:var(--badbg);border:1px solid var(--bad);color:var(--ink);border-radius:10px;padding:10px 12px;font-size:.9rem;margin-bottom:14px}
+button.p{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer}
+button.s{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer}
+select,input{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--acc)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.exp{background:var(--acc2);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.94rem}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.fc{min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.25rem;padding:20px;cursor:pointer;user-select:none}
+.tag{font-size:.78rem;color:var(--mute)}
+.calc label{display:block;margin:6px 0 2px;font-size:.88rem;color:var(--mute)}
+.res{margin-top:8px;font-weight:600;color:var(--ok)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.big{font-size:2rem;font-weight:700;line-height:1.1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.trow{display:flex;gap:10px;align-items:center;margin:8px 0}.tn{flex:1;min-width:0}
+button.sm{padding:6px 12px;font-size:.85rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer;margin-left:6px}
+.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.opt .k{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:6px;background:var(--acc2);color:var(--mute);font-size:.8rem;margin-right:10px}
+.opt:disabled{cursor:default}.opt.pick{border-color:var(--acc);background:var(--acc2)}
+.blindnote{background:var(--badbg);border:1px solid var(--bad);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.9rem}
+details{margin-top:14px}
+ol{padding-left:1.3rem}
+</style>
+</head>
+<body>
+<header>
+<h1>FCC GROL Study Guide</h1>
+<p class="sub">Element 1 (Marine rules &amp; operating practice) + Element 3 (Electronic fundamentals)</p>
+</header>
+<nav><div id="tabs"></div></nav>
+<main>
+<div class="warn"><b>Read this first:</b> Practice now includes the real FCC Element 1 and Element 3 question pools (2009 edition, supplied by the student; the current pool may have small updates). My own earlier questions and the hard set are extra practice. Facts like frequencies and formulas are what carry over. Confirm any figure you're unsure of against your pool or the CFR.</div>
+
+<section id="home" class="on">
+<div id="dash"></div>
+<div class="card"><h2>How to study tonight</h2>
+<ol>
+<li><b>Diagnostic first (5 min).</b> It maps what you don't know, so you skip what you do.</li>
+<li><b>Smart sessions.</b> Answer, read the explanation, repeat. Misses return 3 questions later. Tag each answer Guess / Think so / Sure. "Sure but wrong" is a blind spot and gets top priority.</li>
+<li><b>Math drills (15 min).</b> Most Element 3 points are calculations. Fresh random numbers every time.</li>
+<li><b>Flashcards</b> for frequencies and rules. Say the answer aloud before flipping.</li>
+<li><b>Skim the notes only for topics the map shows as red.</b></li>
+<li><b>Full mock for each element</b> when both readiness numbers pass 80%. Then sleep: memory consolidates overnight.</li>
+</ol>
+<p class="tag">Keys: 1-4 pick an answer, Enter/Space for next. Flashcards: Space flips, 1 = again, 2 = know it.</p></div>
+<div class="card"><h2>Exam format</h2>
+<table><tr><th>Element</th><th>Subject</th><th>Questions</th><th>To pass</th></tr>
+<tr><td>1</td><td>Basic radio law &amp; operating practice (marine)</td><td>24</td><td>18 (75%)</td></tr>
+<tr><td>3</td><td>Electronic fundamentals &amp; techniques</td><td>100</td><td>75 (75%)</td></tr></table>
+<p>Both are required for the GROL. Bring photo ID and your SSN/FRN; ask your COLEM about calculators.</p>
+<p class="tag">Progress is saved on this device only. <a href="#" id="reset">Reset progress</a></p></div>
+</section>
+
+<section id="e1">
+<div class="card"><h2>Memory hooks</h2><ul>
+<li><b>Mayday</b> from French <i>m'aider</i> (help me). <b>Pan-Pan</b> = urgent. <b>Sécurité</b> = safety.</li>
+<li><b>Seelonce</b> = silence. Mayday: keep quiet. Fini: you may talk again.</li>
+<li><b>A1-A2-A3-A4:</b> Very close (VHF), Middle (MF), Inmarsat, Poles.</li>
+<li><b>Ch 16</b> = 156.8 (distress). <b>Ch 70</b> = 156.525 (DSC). <b>2182</b> voice, <b>2187.5</b> DSC.</li>
+<li><b>Parts:</b> 80 = boats, 87 = aviation, 97 = amateur, 13 = commercial operator licenses.</li>
+</ul></div>
+<div class="card"><h2>Element 1: Rules &amp; Operating Practice</h2>
+<h3>Distress, urgency, safety</h3>
+<table><tr><th>Level</th><th>Word</th><th>Meaning</th></tr>
+<tr><td>Distress</td><td>MAYDAY ×3</td><td>Grave &amp; imminent danger, need help now</td></tr>
+<tr><td>Urgency</td><td>PAN-PAN ×3</td><td>Urgent message about safety of ship/person</td></tr>
+<tr><td>Safety</td><td>SÉCURITÉ ×3</td><td>Navigation or weather warning</td></tr></table>
+<p>Priority: <b>Distress &gt; Urgency &gt; Safety &gt; all else</b>. False distress is illegal.</p>
+<p><b>Distress call format:</b> MAYDAY MAYDAY MAYDAY, THIS IS (vessel name ×3, call sign/MMSI), MAYDAY (name), position, nature of distress, assistance needed, persons aboard, other useful info, OVER.</p>
+<p><b>Seelonce Mayday</b> = keep silence. <b>Seelonce Fini</b> = distress traffic over. <b>Mayday Relay</b> = relaying for another vessel.</p>
+<h3>Frequencies to memorize</h3>
+<table><tr><th>Use</th><th>Frequency</th></tr>
+<tr><td>VHF distress / safety / calling (Ch 16)</td><td>156.800 MHz</td></tr>
+<tr><td>VHF DSC (Ch 70)</td><td>156.525 MHz (no voice)</td></tr>
+<tr><td>Bridge-to-bridge (Ch 13)</td><td>156.650 MHz, 1 W</td></tr>
+<tr><td>MF voice distress</td><td>2182 kHz</td></tr>
+<tr><td>MF DSC</td><td>2187.5 kHz</td></tr>
+<tr><td>NAVTEX</td><td>518 kHz</td></tr>
+<tr><td>EPIRB</td><td>406 MHz (+121.5 MHz homing)</td></tr>
+<tr><td>SART</td><td>9 GHz radar band</td></tr></table>
+<h3>GMDSS sea areas</h3>
+<ul><li><b>A1:</b> VHF coverage ≈ 20–30 nm</li><li><b>A2:</b> MF coverage ≈ 100–150 nm</li><li><b>A3:</b> Inmarsat, 70°N–70°S</li><li><b>A4:</b> polar, above 70°</li></ul>
+<h3>Procedures</h3>
+<ul><li>Call on Ch 16, then <b>move to a working channel</b>. Keep 16 clear.</li>
+<li>No answer: repeat at 2-minute intervals, up to 3 times, then wait ≥15 minutes.</li>
+<li>Use minimum power necessary (max 25 W VHF).</li>
+<li>Identify with call sign at end of communication. Logs use <b>UTC</b>.</li>
+<li>Prowords: <b>Over</b> (reply expected), <b>Out</b> (done), <b>Roger</b> (received), <b>Say again</b>.</li>
+<li>No obscene/profane language, no false signals, secrecy of communications (distress exempt).</li></ul>
+<h3>Licensing</h3>
+<ul><li><b>Part 80</b> maritime, <b>Part 13</b> commercial operator licenses, <b>Part 87</b> aviation, <b>Part 97</b> amateur, <b>Part 2</b> allocations.</li>
+<li>GROL: lifetime. Ship station license: 10 years. Safety radio certificate: 1 year.</li>
+<li>Ship radar maintenance needs the Radar Endorsement (Element 8).</li>
+<li>Ship logs: keep ≥1 year (distress records longer).</li>
+<li>ITU = global radio regs; IMO/SOLAS = carriage requirements; FCC = U.S. non-federal; NTIA = federal.</li></ul>
+<h3>Phonetic alphabet</h3>
+<p>Alfa Bravo Charlie Delta Echo Foxtrot Golf Hotel India Juliett Kilo Lima Mike November Oscar Papa Quebec Romeo Sierra Tango Uniform Victor Whiskey X-ray Yankee Zulu</p>
+</div></section>
+
+<section id="e3">
+<div class="card"><h2>Memory hooks</h2><ul>
+<li><b>ELI the ICE man:</b> voltage (E) leads current (I) in an inductor (L); current leads voltage in a capacitor (C).</li>
+<li><b>Series = add</b> resistors/inductors; <b>parallel = add</b> capacitors. Opposites swap.</li>
+<li><b>Parallel R:</b> answer is always smaller than the smallest resistor.</li>
+<li><b>Doubling:</b> power +3 dB, voltage +6 dB, power x10 = +10 dB.</li>
+<li><b>Z ratio = turns ratio squared.</b> Voltage ratio = turns ratio.</li>
+<li><b>Class C</b> = conducts least, most efficient, least linear.</li>
+</ul></div>
+<div class="card"><h2>Element 3: Electronics</h2>
+<h3>Core formulas</h3>
+<table>
+<tr><td>Ohm's law</td><td><span class="f">E = I·R</span> &nbsp; <span class="f">P = E·I = I²R = E²/R</span></td></tr>
+<tr><td>Series R</td><td><span class="f">R1 + R2 + …</span></td></tr>
+<tr><td>Parallel R</td><td><span class="f">(R1·R2)/(R1+R2)</span> or <span class="f">1/(1/R1+1/R2+…)</span></td></tr>
+<tr><td>Capacitors</td><td>Series like parallel R; parallel add</td></tr>
+<tr><td>Reactance</td><td><span class="f">XL = 2πfL</span> &nbsp; <span class="f">XC = 1/(2πfC)</span></td></tr>
+<tr><td>Resonance</td><td><span class="f">f = 1/(2π√LC)</span></td></tr>
+<tr><td>Q / bandwidth</td><td><span class="f">Q = X/R</span> &nbsp; <span class="f">BW = f/Q</span></td></tr>
+<tr><td>Time constant</td><td><span class="f">τ = RC</span> (or L/R); 63.2% per τ, 5τ ≈ done</td></tr>
+<tr><td>Sine waves</td><td>RMS=0.707·pk, pk=1.414·RMS, P-P=2·pk, avg=0.637·pk</td></tr>
+<tr><td>Transformer</td><td><span class="f">Vs/Vp = Ns/Np</span>, <span class="f">Z ratio = (N ratio)²</span></td></tr>
+<tr><td>Wavelength</td><td><span class="f">λ(m) = 300/f(MHz)</span></td></tr>
+<tr><td>dB</td><td><span class="f">10·log(P2/P1)</span>, <span class="f">20·log(V2/V1)</span>; ×2 = 3 dB; ×10 = 10 dB</td></tr>
+<tr><td>dBm</td><td>0 dBm = 1 mW; 30 dBm = 1 W</td></tr>
+<tr><td>SWR</td><td>Zload/Z0 (larger ÷ smaller)</td></tr>
+</table>
+<h3>Passive &amp; AC</h3>
+<ul><li>ELI the ICE man: inductor current lags; capacitor current leads.</li>
+<li>Series resonance: minimum Z, max current. Parallel resonance: maximum Z.</li>
+<li>Skin effect: RF flows on conductor surface.</li>
+<li>Max power transfer when load = source impedance.</li>
+<li>Resistor code: 0 Blk, 1 Brn, 2 Red, 3 Org, 4 Yel, 5 Grn, 6 Blu, 7 Vio, 8 Gry, 9 Wht; Gold ±5%, Silver ±10%.</li></ul>
+<h3>Semiconductors</h3>
+<ul><li>Diode drop: Si 0.7 V, Ge 0.3 V. Zener = voltage regulator (reverse breakdown).</li>
+<li>BJT: base, collector, emitter. FET: gate, drain, source. MOSFETs are static sensitive.</li>
+<li>Common emitter inverts 180°.</li>
+<li>Amplifier classes: A (360°, linear), AB, B (180°), C (&lt;180°, efficient, RF power).</li>
+<li>Op amp inverting: -Rf/Rin; non-inverting: 1 + Rf/Rin.</li>
+<li>Bridge rectifier = 4 diodes, ripple 2× line (120 Hz).</li></ul>
+<h3>Digital</h3>
+<ul><li>AND (all high), OR (any high), NOT, NAND/NOR (universal), XOR (inputs differ).</li>
+<li>Binary: 1,2,4,8,16… Flip-flop = 1 bit of memory.</li></ul>
+<h3>Transmitters &amp; receivers</h3>
+<ul><li>AM BW = 2× audio. FM mod index = deviation ÷ modulating freq.</li>
+<li>Balanced modulator suppresses carrier (SSB).</li>
+<li>Mixer: sum &amp; difference. Superhet image = f + 2·IF.</li>
+<li>AGC levels audio; squelch mutes noise. Crystal osc = most stable. PLL locks VCO to reference.</li>
+<li>Low-pass filter removes harmonics. Pre-emphasis boosts highs in FM.</li></ul>
+<h3>Antennas &amp; lines</h3>
+<ul><li>Coax velocity factor ≈ 0.66 (solid PE). Matched line → SWR 1:1.</li>
+<li>dBi = dBd + 2.15. ERP = power × (gain − losses).</li>
+<li>Ionosphere: D absorbs by day; F refracts HF.</li></ul>
+<h3>Batteries &amp; safety</h3>
+<ul><li>Lead-acid 2.1 V/cell, full SG ≈ 1.265–1.280; NiCd 1.2 V/cell. Series adds V; parallel adds capacity.</li>
+<li>Ventilate when charging. Acid into water. Discharge capacitors. Cut power first when rescuing shock victims; one-hand rule.</li>
+<li>Voltmeter in parallel; ammeter in series.</li></ul>
+</div></section>
+
+<section id="cards"><div class="card" id="fcBox"></div></section>
+
+<section id="quiz"><div class="card" id="quizBox"></div></section>
+
+<section id="drill"><div class="card"><h2>Math drills</h2><p class="tag">Random numbers every time, answers within 3% accepted, full worked solution after each one.</p><div id="drillBox"></div></div></section>
+
+<section id="calc"><div class="grid">
+<div class="card calc"><h2>Ohm's law / power</h2>
+<label>Voltage (V)</label><input id="o_e" type="number" step="any"><label>Current (A)</label><input id="o_i" type="number" step="any"><label>Resistance (Ω)</label><input id="o_r" type="number" step="any">
+<div class="row"><button class="p" onclick="ohm()">Solve</button></div><div class="res" id="o_out">Fill any two</div></div>
+<div class="card calc"><h2>Reactance</h2>
+<label>Frequency (Hz)</label><input id="x_f" type="number" step="any"><label>Inductance (H)</label><input id="x_l" type="number" step="any"><label>Capacitance (F)</label><input id="x_c" type="number" step="any">
+<div class="row"><button class="p" onclick="xr()">Calculate</button></div><div class="res" id="x_out"></div></div>
+<div class="card calc"><h2>Resonance</h2>
+<label>L (µH)</label><input id="r_l" type="number" step="any"><label>C (pF)</label><input id="r_c" type="number" step="any">
+<div class="row"><button class="p" onclick="res()">f₀</button></div><div class="res" id="r_out"></div></div>
+<div class="card calc"><h2>Decibels</h2>
+<label>Power ratio (P2/P1)</label><input id="d_p" type="number" step="any"><label>Voltage ratio (V2/V1)</label><input id="d_v" type="number" step="any">
+<div class="row"><button class="p" onclick="db()">dB</button></div><div class="res" id="d_out"></div></div>
+<div class="card calc"><h2>Wavelength</h2>
+<label>Frequency (MHz)</label><input id="w_f" type="number" step="any">
+<div class="row"><button class="p" onclick="wl()">λ</button></div><div class="res" id="w_out"></div></div>
+<div class="card calc"><h2>Parallel resistors</h2>
+<label>Values, comma-separated (Ω)</label><input id="p_v" placeholder="6,3">
+<div class="row"><button class="p" onclick="par()">Total</button></div><div class="res" id="p_out"></div></div>
+</div></section>
+</main>
+<script src="data.js"></script>
+<script src="real.js"></script>
+<script src="figrows.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
