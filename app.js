@@ -10,7 +10,7 @@ const R = (x, d = 3) => +Number(x).toPrecision(d);
 
 // ===== Real FCC Element 3 pool (supplied by user) =====
 if (typeof RP !== "undefined") RP.forEach(r => Q.push({ e: r[7], t: "Pool " + RSUB[r[1]], k: r[0], q: r[2], a: r[3], w: [r[4], r[5], r[6]], f: r[8], x: "From the FCC Element " + r[7] + " question pool (key topic " + r[0] + ").", p: 1 }));
-const lastish = o => /^(all|none|both|neither)\b.*\b(above|these|of the)/i.test(o);
+const lastish = o => /^(all|none|both|neither|any one|only one)\b.*\b(above|these|of the)/i.test(o);
 
 // ===== State =====
 let S = store.get("v2", { q: {}, f: {}, m: {}, hist: [] });
